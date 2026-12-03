@@ -159,13 +159,14 @@ Refund rates are an interesting metric because refund dates are, generally, betw
 
 Returns happened predominately between two product lines, the 27in 4K Gaming Monitor and the Apple Airpods Headphones. For each year, at least 75% of all returns were from these two products.
 
-<img width="1583" height="932" alt="image" src="https://github.com/user-attachments/assets/6d097f3b-e2c1-4218-b0a7-71314cec4ad5" />
+<img width="1606" height="920" alt="image" src="https://github.com/user-attachments/assets/4cd7b8ab-0c0e-4fc0-ba59-a60a4cbad90e" />
 
-| Date | # of Sales | # of Returns | % of Returns<br>Against All Transactions |
-| --- | --- | --- | --- |
-| 5/31/2020 | 2153 | 250 | 10.4% |
-| 7/31/2020 | 2069 | 235 | 10.2% |
-| 3/31/2021 | 1909 | 223 | 10.5% |
+| Date | # of Returns | % of Returns |
+| --- | --- | --- |
+| 5/31/2020 | 322 | 10.5% |
+| 6/30/2020 | 275 | 10.2% |
+| 8/31/2020 | 310 | 10.3% |
+
 
 
 ## Apple Products and Refunds
