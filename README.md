@@ -14,7 +14,7 @@ The work below is research on the overall trends at Elist, focused on the peak-C
 
 | Sales & Growth | Loyalty | Refunds |
 | --- | --- | --- |
-| This is the paragraph where I summarize findings. <br><br><ul><li>Sales grew 163% from 2019 to 2020, but then lost 51% of those gains over the following two years. </li> <li>NA made up 52% of all sales, but saw three sharp drops in sales throughout 2020 and 2022 (49%, 51%, and 58%).</li><li>NA sales during 2020 grew predominately due to Macbook Air Laptop sales, but those sales didn't last into 2021 and 2022. The 27in 4K Gaming Monitor also sold well, and its strong seasonal spikes survived drops from other products.</li></ul> | Loyalty customers are a stabilizing force against adverse marketing conditions. <br><br><ul><li>Loyalty member sales followed more of a bell curve compared to non-loyalty members, with sales ending higher at the end of 2022 compared to the start of 2019.</li><li>Non-loyalty members did have a spike in sales in 2020, but by the end of 2022 overall sales were lower than at the start of 2019.</li><li>After a surge in sales in 2021, non-loyalty sales drop 51% over a course of three months, falling below loyalty sales numbers.</li> </ul> | This is the paragraph where I summarize findings.<br><br><ul><li>Refunds may be unrerliable; their dates are 1.86 years - 4.94 years after the purchase date. Thus there are no refund dates within the most recent two years.</li> <li>Refunds almost never exceeded 10% of sales.</li><li>Item 3</li></ul> |
+| This is the paragraph where I summarize findings. <br><br><ul><li>Sales grew 163% from 2019 to 2020, but then lost 51% of those gains over the following two years. </li> <li>NA made up 52% of all sales, but saw three sharp drops in sales throughout 2020 and 2022 (49%, 51%, and 58%).</li><li>NA sales during 2020 grew predominately due to Macbook Air Laptop sales, but those sales didn't last into 2021 and 2022. The 27in 4K Gaming Monitor also sold well, and its strong seasonal spikes survived drops from other products.</li></ul> | Loyalty customers are a stabilizing force against adverse marketing conditions. <br><br><ul><li>Loyalty member sales followed more of a bell curve compared to non-loyalty members, with sales ending higher at the end of 2022 compared to the start of 2019.</li><li>Non-loyalty members did have a spike in sales in 2020, but by the end of 2022 overall sales were lower than at the start of 2019.</li><li>After a surge in sales in 2021, non-loyalty sales drop 51% over a course of three months, falling below loyalty sales numbers.</li> </ul> | Refunds may be unrerliable; their dates are 1.86 years - 4.94 years after the purchase date. Thus there are no refund dates within the most recent two years.<br><br><ul><li>Refunds almost never exceeded 10% of sales, and the number is that high due predominately to only two products, the 27in 4K Gaming Monitor, and Apple Airpod Headphones.</li> <li>Apple Airpods Headphones were by far the largest Apple refund item (85%), but were not the always the highest seller. There may be a quality issue here. </li><li>Without sales data from before 2019, it is impossible to make meaningful recommendations.</li></ul> |
 
 # Sales & Growth Trends
 
@@ -202,8 +202,23 @@ Despite fewer products, and nearly identical sales numbers (51% of all sales com
 
 ### Apple Products
 
+<img width="1624" height="839" alt="image" src="https://github.com/user-attachments/assets/ef0a2598-73fc-488d-9f6d-6308110e64b2" />
 
-### Refunds
+| Date | # of Returns for<br>Apple Airpods Headphones |
+| --- | --- |
+| 5/31/2020 | 169 |
+| 12/31/2020 | 168 |
+| 1/31/2021 | 169 |
 
+As mentioned before, Apple refunds were led by Apple Airpods Headphones, which accounted for 85% of all Apple refunds. Given the refund dates are at least two years delayed, this means that refunds are worse than they seem, because these high rewards are from 2022 sales, when sales had already dropped quite a bit. There is likely a quality issue regarding the headphones.
+
+All this is a bit unreliable, because the refund values are so many years past the purchase date. Without sales data from before 2019, it is impossible to make meaningful recommendations.
+
+# Recommendations
+- Sales and Growth
+- Loyalty Program
+- Refunds
+  - Without prior sales data, it is impossible to develop meaningful takeaways. Refund data should be evaluated for accuracy; it is not reasonable to be honoring refunds years after the purchase date.
+  - Apple Airpods Headphones may have manufacturers defects, as they account for 85% of all Apple refunds.
 
 # Data Set
