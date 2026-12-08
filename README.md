@@ -14,7 +14,7 @@ The work below is research on the overall trends at Elist, focused on the peak-C
 
 | Sales & Growth | Loyalty | Refunds |
 | --- | --- | --- |
-| This is the paragraph where I summarize findings. <br><br><ul><li>Sales grew 163% from 2019 to 2020, but then lost 51% of those gains over the following two years. </li> <li>NA made up 52% of all sales, but saw three sharp drops in sales throughout 2020 and 2022 (49%, 51%, and 58%).</li><li>NA sales during 2020 grew predominately due to Macbook Air Laptop sales, but those sales didn't last into 2021 and 2022. The 27in 4K Gaming Monitor also sold well, and its strong seasonal spikes survived drops from other products.</li></ul> | Loyalty customers are a stabilizing force against adverse marketing conditions. <br><br><ul><li>Loyalty member sales followed more of a bell curve compared to non-loyalty members, with sales ending higher at the end of 2022 compared to the start of 2019.</li><li>Non-loyalty members did have a spike in sales in 2020, but by the end of 2022 overall sales were lower than at the start of 2019.</li><li>After a surge in sales in 2021, non-loyalty sales drop 51% over a course of three months, falling below loyalty sales numbers.</li> </ul> | This is the paragraph where I summarize findings.<br><br><ul><li>Item 1</li> <li>Item 2</li><li>Item 3</li></ul> |
+| This is the paragraph where I summarize findings. <br><br><ul><li>Sales grew 163% from 2019 to 2020, but then lost 51% of those gains over the following two years. </li> <li>NA made up 52% of all sales, but saw three sharp drops in sales throughout 2020 and 2022 (49%, 51%, and 58%).</li><li>NA sales during 2020 grew predominately due to Macbook Air Laptop sales, but those sales didn't last into 2021 and 2022. The 27in 4K Gaming Monitor also sold well, and its strong seasonal spikes survived drops from other products.</li></ul> | Loyalty customers are a stabilizing force against adverse marketing conditions. <br><br><ul><li>Loyalty member sales followed more of a bell curve compared to non-loyalty members, with sales ending higher at the end of 2022 compared to the start of 2019.</li><li>Non-loyalty members did have a spike in sales in 2020, but by the end of 2022 overall sales were lower than at the start of 2019.</li><li>After a surge in sales in 2021, non-loyalty sales drop 51% over a course of three months, falling below loyalty sales numbers.</li> </ul> | This is the paragraph where I summarize findings.<br><br><ul><li>Refunds may be unrerliable; their dates are 1.86 years - 4.94 years after the purchase date. Thus there are no refund dates within the most recent two years.</li> <li>Refunds almost never exceeded 10% of sales.</li><li>Item 3</li></ul> |
 
 # Sales & Growth Trends
 
@@ -188,6 +188,22 @@ On Average, throughout all refunds, Apple Airpods Headphones were 82% higher tha
 
 
 ## Apple Products and Refunds
+
+<img width="1624" height="994" alt="image" src="https://github.com/user-attachments/assets/266c0fe8-4e1f-4df4-9786-bf1c5f69881a" />
+
+| Differences in Apple Products vs. Other Products | Amount |
+| --- | --- |
+| Average difference in monthly refunds | 17.6 more refunds among Apple products |
+| Median difference in monthly refunds | 7.5 more refunds among Apple products |
+| Average Before 8/31/2021<br>(When Returns Dropped to 0) | 27.2 more refunds among Apple products |
+| Median Before 8/31/2021<br>(When Returns Dropped to 0) | 17.0 more refunds among Apple products |
+
+Despite fewer products, and nearly identical sales numbers (51% of all sales come from Apple products, 49% from all other products), Apple products make up the majority of refunds. Most of those are from Apple Airpods Headphones, but throughout the refund periods Apple products account for an average of 27 more refunds per month. 
+
 ### Apple Products
+
+
 ### Refunds
+
+
 # Data Set
