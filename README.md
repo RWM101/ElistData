@@ -207,9 +207,9 @@ Despite fewer products, and nearly identical sales numbers (51% of all sales com
 
 | Year | # of Returns for<br>Apple Airpods Headphones | # of Returns for<br>Macbook Air Laptop | # of Returns for<br>Apple iPhone |
 | --- | --- | --- | --- |
-| 2019 | 473 | 5 | 67 |
-| 2020 | 1,529 | 13 | 311 |
-| 2021 | 634 | 4 | 75 |
+| 2019 | 473 | 67 | 5 |
+| 2020 | 1,529 | 311 | 13 |
+| 2021 | 634 | 75 | 4 |
 
 As mentioned before, Apple refunds were led by Apple Airpods Headphones, which accounted for 85% of all Apple refunds. The sales of Apple Airpods Headphones accounts for 92% of all Apple orders, so these high refund counts aligns with order numbers.
 
