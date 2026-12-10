@@ -145,12 +145,12 @@ Apple Airpods Headphones had volatile but stable growth in 2019 and 2020, hittin
 | Date | # of Returns | % of Returns |
 | --- | --- | --- |
 | 5/31/2020 | 322 | 10.5% |
-| 6/30/2020 | 275 | 10.2% |
+| 7/31/2020 | 275 | 10.2% |
 | 8/31/2020 | 310 | 10.3% |
 
-Refund rates are, generally, between 2-5 years after the original purchase date. This is why there are no recent returns, and this dimension needs review for accuracy.
+Refund rates are at least 1.86 years after the original purchase date. This is why there are no recent returns, and this dimension needs review for accuracy.
 
-Refund rates nearly doubled as a percentage of sales from 2019 to 2020. This coincides with the increase in sales; with the gap in refund dates against purchase dates, it isn't clear if products from 2-5 years ago warranted more refunds in 2020, or if coinciding with an increase sales means that refund processing may have been more lax or otherwise changed during the busy 2020 year.
+As a percentage of sales, refund rates increased 61% from 2019 to 2020. This coincides with the increase in sales; with the gap in refund dates against purchase dates, it isn't clear if products from 2-5 years ago warranted more refunds in 2020, or if coinciding with an increase sales means that refund processing may have been more lax or otherwise changed during the busy 2020 year.
 
 <img width="1982" height="932" alt="image" src="https://github.com/user-attachments/assets/3f3f651d-63ed-4ebb-86e3-8d3e7d98daca" />
 
@@ -167,7 +167,7 @@ Refund rates nearly doubled as a percentage of sales from 2019 to 2020. This coi
 | ThinkPad Laptop | 62 | 197 | 84 | 0 |
 | **Total** | **965** | **3,120** | **1,294** | **0** |
 
-Returns happened predominately between two product lines, the 27in 4K Gaming Monitor and the Apple Airpods Headphones. For each year 76% of all returns were from these two products.
+Returns happened predominately between two product lines, the 27in 4K Gaming Monitor and the Apple Airpods Headphones. For each year about ¾ of all returns (75.5%, 75.3%, 77.5%) were from these two products.
 
 <img width="1567" height="839" alt="image" src="https://github.com/user-attachments/assets/2cc83eab-d857-4f50-9161-b9769b28e3f0" />
 
@@ -184,7 +184,7 @@ Returns happened predominately between two product lines, the 27in 4K Gaming Mon
 | 27in 4K Gaming Monitor | 86 | 9/30/2020 |
 | 27in 4K Gaming Monitor | 110 | 12/31/2020 |
 
-Refunds remained somewhat low during the entire return window, nearly always below 10% of all sales. Refunds climbed steadily throughout 2019 and 2020, before dropping sharply in 2021. The 27in 4K Gaming Monitor and Apple Airpods Headphones drove the majority of refunds, accounting for 76% of all refunded sales.
+Refunds remained somewhat low during the entire return window, nearly always below 10% of all sales. Refunds climbed steadily throughout 2019 and 2020, before dropping sharply in 2021. The 27in 4K Gaming Monitor and Apple Airpods Headphones drove the majority of refunds, accounting for 76% of all refunds.
 
 On Average, throughout all refunds, Apple Airpods Headphone refunds were 82% higher than the 27in 4K Gaming Monitor, due to their order counts being roughly double.
 
@@ -211,7 +211,7 @@ Despite fewer products, and nearly identical sales numbers (51% of all sales com
 | 2020 | 1,529 | 311 | 13 |
 | 2021 | 634 | 75 | 4 |
 
-As mentioned before, Apple refunds were led by Apple Airpods Headphones, which accounted for 85% of all Apple refunds. The sales of Apple Airpods Headphones accounts for 92% of all Apple orders, so these high refund counts aligns with order numbers.
+As mentioned before, Apple refunds were led by Apple Airpods Headphones, which accounted for 85% of all Apple refunds. The sales of Apple Airpods Headphones account for 92% of all Apple orders, so these high refund counts align with order numbers.
 
 # Recommendations
 - Sales and Growth
