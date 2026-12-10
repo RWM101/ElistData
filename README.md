@@ -218,6 +218,5 @@ As mentioned before, Apple refunds were led by Apple Airpods Headphones, which a
 - Loyalty Program
 - Refunds
   - Without prior sales data, it is impossible to develop meaningful takeaways. Refund data should be evaluated for accuracy; it is not reasonable to be honoring refunds years after the purchase date.
-  - Apple Airpods Headphones may have manufacturers defects, as they account for 85% of all Apple refunds.
 
 # Data Set
