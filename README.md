@@ -14,7 +14,7 @@ The work below is research on the overall trends at Elist, focused on the peak-C
 
 | Sales & Growth | Loyalty | Refunds |
 | --- | --- | --- |
-| This is the paragraph where I summarize findings. <br><br><ul><li>Sales grew 163% from 2019 to 2020, but then lost 51% of those gains over the following two years. </li> <li>NA made up 52% of all sales, but saw three sharp drops in sales throughout 2020 and 2022 (49%, 51%, and 58%).</li><li>NA sales during 2020 grew predominately due to Macbook Air Laptop sales, but those sales didn't last into 2021 and 2022. The 27in 4K Gaming Monitor also sold well, and its strong seasonal spikes survived drops from other products.</li></ul> | Loyalty customers are a stabilizing force against adverse marketing conditions. <br><br><ul><li>Loyalty member sales followed more of a bell curve compared to non-loyalty members, with sales ending higher at the end of 2022 compared to the start of 2019.</li><li>Non-loyalty members did have a spike in sales in 2020, but by the end of 2022 overall sales were lower than at the start of 2019.</li><li>After a surge in sales in 2021, non-loyalty sales drop 51% over a course of three months, falling below loyalty sales numbers.</li> </ul> | Refund dates are 1.86 - 4.94 years after the purchase date, and should be reviewed for quality.<br><br><ul><li>Refunds almost never exceeded 10% of sales, and the number is that high due predominately to only two products, the 27in 4K Gaming Monitor, and Apple Airpod Headphones.</li> <li>Apple Airpods Headphones were by far the largest Apple refund item (85%), but also had nearly double the number of orders as its nearest competitor, the 27in 4K Gaming Monitor. </li><li>Apple Airpods Headphones made up 92% of all Apple orders, so their high refund rate is misleading; refund rates are slightly below their Apple market share.</li></ul> |
+| This is the paragraph where I summarize findings. <br><br><ul><li>Sales grew 163% from 2019 to 2020, but then lost 51% of those gains over the following two years. </li> <li>NA made up 52% of all sales, but saw three sharp drops in sales throughout 2020 and 2022 (49%, 51%, and 58%).</li><li>NA sales during 2020 grew predominately due to Macbook Air Laptop sales, but those sales didn't last into 2021 and 2022. The 27in 4K Gaming Monitor also sold well, and its strong seasonal spikes survived drops from other products.</li><li>The 27in 4K Gaming Monitor was able to recoup much of its initial losses. It may be a seasonal or evergreen product.</li></ul> | Loyalty customers are a stabilizing force against adverse marketing conditions. <br><br><ul><li>Loyalty member sales followed more of a bell curve compared to non-loyalty members, with sales ending higher at the end of 2022 compared to the start of 2019.</li><li>Non-loyalty members did have a spike in sales in 2020, but by the end of 2022 overall sales were lower than at the start of 2019.</li><li>After a surge in sales in 2021, non-loyalty sales drop 51% over a course of three months, falling below loyalty sales numbers.</li> </ul> | Refund dates are 1.86 - 4.94 years after the purchase date, and should be reviewed for quality.<br><br><ul><li>Refunds almost never exceeded 10% of sales, and the number is that high due predominately to only two products, the 27in 4K Gaming Monitor, and Apple Airpod Headphones.</li> <li>Apple Airpods Headphones were by far the largest Apple refund item (85%), but also had nearly double the number of orders as its nearest competitor, the 27in 4K Gaming Monitor. </li><li>Apple Airpods Headphones made up 92% of all Apple orders, so their high refund rate is misleading; refund rates are slightly below their Apple market share.</li></ul> |
 
 # Sales & Growth Trends
 
@@ -42,7 +42,11 @@ Sales had healthy growth before dropping gradually in 2021, at the heart of Covi
 | 2 | 2021-2022 | 447,820.36 | 252,652.86 | -44% |
 | 3 | Late 2022 | 224,987.54 | 102,029.06 | -55% |
 
-The NA region takes up roughly 52% of all sales, and it had three large drops in sales, representing losses of 44%-55% of total sales. The other regions have similar falls, but NA retains the largest impact in sales throughout.
+Regionally, sales were driven heavily by NA and then EMEA regions, followed by APAC and LATAM.
+
+- The NA region takes up roughly 52% of all sales.
+- NA had three large drops in sales, representing losses of 44%-55% of total sales.
+- The other regions have similar falls, but NA retains the largest impact in sales throughout.
 
 ### NA-Specific Sales Drops
 
@@ -54,11 +58,13 @@ The NA region takes up roughly 52% of all sales, and it had three large drops in
 | **Low Point in Sales** | $300,258.02 | $234,897.35 | $98,678.89 |
 | **Percentage Growth** | -49% | -51% | -58% |
 
-Looking at NA-only sales, the top three products (27in 4K Gaming Monitor, Apple Airpods Headphones, and Macbook Air Laptop) make up 86% of all sales. When ThinkPad Laptops are included, those four products account for 96% of total NA sales.
+In NA, four products drove 96% of sales, and all four fell sharply in winter 2020–21 and again in winter 2021–22. Only the 27in 4K Gaming Monitor came back after the first drop, and no product came back after the second.
 
-By the end of 2020 all products are doing well, with Apple Airpods Headphones and Macbook Air Laptop nearly tied for second place in sales. By February of 2021, sales for all four products have dropped by **49%**, with only the 27in 4K Gaming Monitor returning close to its original high of $189,399.24 in sales. The Macbook Air Laptop in particular fails to recover, taking a full year to reach only 65% of the prior high.
-
-By the end of 2021, the highest sales month is only 81% of the prior year, with only the 27in 4K Gaming Monitor bouncing back (with the 2021 high point being 98% of last year's high point). This is when the next large drop in sales occurs, and sales again drop by **51%**. All products follow the same trajectory as last year, except for the ThinkPad Laptops, which loses sales over five months instead of the standard two months. Macbook Air Laptops, still struggling more than other products to recover from the prior drop in sales, sheds half (48%) of its total sales again. The aftermath of this drop is very different; no products recover over the following year, with only Apple Airpods Headphones recovering the most with a high point 60% of the prior year's peak.
+- The 27in 4K Gaming Monitor, Apple Airpods Headphones, and Macbook Air Laptop make up 86% of NA sales; adding the ThinkPad Laptop brings it to 96%.
+- By February 2021, NA sales fell 49%. Only the 27in 4K Gaming Monitor came back, reaching 98% of its prior $189,399 high by late 2021.
+- Late 2021: NA's best month reached only 81% of 2020's, before a second drop of 51%.
+- The Macbook Air Laptop struggled most: it took a year to reach 65% of its prior high, then lost another 48% in the second drop.
+- After the second drop, no product recovered; Apple Airpods Headphones came closest, peaking at 60% of the prior year's high.
 
 # Loyalty Program
 
@@ -218,6 +224,7 @@ As mentioned before, Apple refunds were led by Apple Airpods Headphones, which a
 
 # Recommendations
 - Sales and Growth
+  - Invest in the 27in 4K Gaming Monitor and subsequent monitors in the same price bracket. It was able to recoup almost all of its initial sales losses, and serve as a good buffer for future sales downturns.
 - Loyalty Program
 - Refunds
   - Without prior sales data, it is impossible to develop meaningful takeaways. Refund data should be evaluated for accuracy; it is not reasonable to be honoring refunds years after the purchase date.
