@@ -45,7 +45,7 @@ Sales had healthy growth before dropping gradually in 2021, at the heart of Covi
 Regionally, sales were driven heavily by NA and then EMEA regions, followed by APAC and LATAM.
 
 - The NA region takes up roughly 52% of all sales.
-- NA had three large drops in sales, representing losses of 44%-55% of total sales.
+- NA had three large drops in monthly sales, of 44%–55% from peak.
 - The other regions have similar falls, but NA retains the largest impact in sales throughout.
 
 ### NA-Specific Sales Drops
@@ -76,21 +76,24 @@ In NA, four products drove 96% of sales, and all four fell sharply in winter 202
 | **Order Count** | December 2020 | Order counts trended upwards, with loyalty members growing faster and reaching parity with non-loyalty order counts. | September 2022 | Order counts are down for both loyalty and non-loyalty members, with loyalty counts stabilizing below non-loyalty order counts. |
 | **AOV** | June 2021 | AOV for non-loyalty members remained higher than loyalty members, particularly in 2021, averaging 40% higher than loyalty members. | October 2022  | After June 2021, non-loyalty member AOV rates averaged 11% lower than loyalty AOV. The last two months show slight increases among non-loyalty members. |
 
-Loyalty members are serving as a stabilizing force of more secure sales, serving as padding against market volatility.
+Loyalty members grew from a small share of sales into Elist's larger source of revenue, cushioning the post-2020 decline in non-loyalty sales until late 2022.
 
-Non-loyalty members were the majority of sales throughout 2019 and 2020. 2020 in particular, during the height of the Covid pandemic, saw an aggressive increase in sales among non-loyalty members, followed by an aggressive drop at the start of 2021, where non-loyalty member sales dropped 51% from December 2020 until March 2021. It took some time for the loyalty program to be beneficial, but with an inflection point in March of 2021, loyalty members were the larger source of income for a year and a half, until September of 2022.
-
-The change was due to steady growth of loyalty member purchasing habits; at the start it was only 2% of all sales, but reached parity with non-loyalty members at the start of 2021. It wasn't until October of 2022 that purchase amounts of loyalty members began to level out while non-loyalty members began to rise.
+- Non-loyalty members drove most sales in 2019 and 2020, including the pandemic surge, then their sales fell 51% from December 2020 to March 2021.
+- Loyalty sales grew steadily, from under 3% of sales in early 2019 to parity with non-loyalty sales by March 2021.
+From March 2021 to September 2022, loyalty members were the larger source of revenue.
+- In October 2022, the trend reversed: loyalty sales leveled off while non-loyalty sales began to rise.
+- In fall 2022, loyalty sales fell 68% from August to October, then leveled off while non-loyalty sales began to rise.
 
 ### AOV
 
-Average Order Value (AOV) for loyalty members has remained very consistent after the first year, averaging $225 for all four years. Non-loyalty AOV has been higher (averaging $263) but slightly more volatile, spiking in orders during the height of the pandemic until June of 2021 where dropping below the AOV of loyalty members for the next year and a half.
+- Average Order Value (AOV) for loyalty members has remained very consistent after the first year, averaging $225 for all four years.
+- Non-loyalty AOV has been higher (averaging $263) but more volatile, spiking in orders during the height of the pandemic until June of 2021 where dropping below the AOV of loyalty members for the next year and a half.
 
 ## Regional Spending Among Loyalty and Non-Loyalty Members
 
 <img width="4040" height="1025" alt="image" src="https://github.com/user-attachments/assets/618370d7-151a-451f-8387-e581f4785616" />
 
-Among the different regions, All loyalty members had higher sales by the end of 2022 than how sales started at the start of 2019. This may be an anomaly depending on when the loyalty program was started, but all regions of non-loyalty members are now lower than how sales started at the start of 2019. From this, loyalty membership is likely a reliable stabilizing force against market fluctuations. Both membership types had sales dominated by the NA market.
+In every region, loyalty sales ended 2022 higher than they started 2019, while non-loyalty sales ended lower. This partly reflects how small the loyalty program was in early 2019. NA dominated sales for both groups and is examined in more detail below.
 
 ### Regional Spending Among Loyalty Members
 
@@ -101,13 +104,12 @@ Among the different regions, All loyalty members had higher sales by the end of 
 | 2021-2022 | APAC, EMEA, NA | $478,150.57 | $260,220.88 | -46% |
 | Late 2022 | NA | $160,393.86 | $44,310.3 | -72% |
 
-Loyalty members had two surges in sales, one by the NA region at the start of 2020, where NA sales went up 199%, and then another at the end of 2020 when sales among APAC, EMEA, and NA went up 93%. LATAM had similar fluctuations, but their sales were both smaller and more even than APAC, EMEA, and NA.
+Loyalty sales had two surges and two drops, mostly in APAC, EMEA, and NA. LATAM followed a similar but smaller and steadier pattern.
 
-There were also two large drops among loyalty members, mirroring the prior boost in sales but less extreme. One was during winter of 2021/2022, when sales among APAC, EMEA, and NA dropped 46%, and then another at the end of 2022, when NA sales dropped 72%.
-
-Ultimately, sales among loyalty members were more stable, and more closely resembles a bell curve, compared to non-loyalty members. Looking at the four years together, sales for loyalty members ended-up higher than where they began.
-
-With it being the largest market, NA sales will be looked at in more detail later on.
+- February–May 2020: NA loyalty sales rose 199%.
+- October–December 2020: APAC, EMEA, and NA loyalty sales rose 93%.
+- December 2021–February 2022: APAC, EMEA, and NA loyalty sales fell 46%.
+- July–October 2022: NA loyalty sales fell 72%, the largest drop for either group.
 
 ### Regional Spending Among Non-Loyalty Members
 
@@ -117,13 +119,12 @@ With it being the largest market, NA sales will be looked at in more detail late
 | 2020-2021 | EMEA, NA | $659,746.07 | $306,606.29 | -54% |
 | 2021-2022 | EMEA, NA | $290,697.65 | $167,938.97 | -42% |
 
-Non-loyalty members had one large surge as 2019 transitioned to 2020, where sales among EMEA and NA increased 155% over six months. APAC and LATAM also had a sales boost, but the majority of sales came from EMEA and NA.
+Non-loyalty sales had one surge and two drops, driven by EMEA and NA, and never recovered after 2020.
 
-There were two large drops in sales. The first was winter of 2020/2021, where EMEA and NA sales dropped 54% over two months. Sales fluctuated significantly in that time, before another drop occurred in the winter of 2021/2022, when sales for EMEA and NA again dropped by 42%. There was another drop in October of 2022, but at that point sales for all regions were already lower than where they started in 2019.
-
-Ultimately, sales among non-loyalty members were far more susceptible to market forces, responding very clearly to Covid-19, for example. However, from 2021 onward sales were on average in freefall; sales were never replenished from non-loyalty members for the last two years, with all regions making less money by the end of 2022 compared to the start of 2019.
-
-With it being the largest market, NA sales will be looked at in more detail later on.
+- October 2019–April 2020: EMEA and NA non-loyalty sales rose 155%.
+- December 2020–February 2021: they fell 54%.
+- December 2021–February 2022: they fell another 42%, with a further drop in October 2022.
+- By the end of 2022, non-loyalty sales in every region were below early 2019 levels.
 
 ## NA Product Sales Among Loyalty and Non-Loyalty Members
 
@@ -141,7 +142,7 @@ With it being the largest market, NA sales will be looked at in more detail late
 
 Loyalty members in NA were weighted heavily towards 27in 4K Gaming Monitor and Apple Airpod Headphones, accounting for 80% of all sales among. While quite volatile, overall sales followed a standard bell curve as sales spiked during Covid-19. The Thinkpad Laptop had volatile sales, hitting peaks at the end of 2020, and again in August of 2021. Macbook Air Laptop sales didn't occur among loyalty members until 7/31/2021.
 
-## Non-Loyalty Members
+### Non-Loyalty Members
 
 NA Non-loyalty member sales were led by the Macbook Air Laptop in 2020, accounting for 40% of all sales of that year. By 2021, those sales had dropped by 52%, dropping again in 2022 by 66%. The 27in 4K Gaming Monitor was initially the top seller in 2019, accounting for 38% of sales. Sales of the 27in 4K Gaming Monitor were eclipsed by the Macbook Air Laptop, but in 2021 and 2022 sales of the Macbook Air Laptop had dropped so much that the 27in 4K Gaming Monitor again became the top-seller among non-loyalty members.
 
@@ -224,7 +225,7 @@ As mentioned before, Apple refunds were led by Apple Airpods Headphones, which a
 
 # Recommendations
 - Sales and Growth
-  - Invest in the 27in 4K Gaming Monitor and subsequent monitors in the same price bracket. It was able to recoup almost all of its initial sales losses, and serve as a good buffer for future sales downturns.
+  - Invest in the 27in 4K Gaming Monitor and subsequent monitors in the same price bracket. It was able to recoup almost all of its initial sales losses after the first dip, and served as a good buffer for future sales downturns.
 - Loyalty Program
 - Refunds
   - Without prior sales data, it is impossible to develop meaningful takeaways. Refund data should be evaluated for accuracy; it is not reasonable to be honoring refunds years after the purchase date.
