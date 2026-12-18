@@ -140,13 +140,21 @@ Non-loyalty sales had one surge and two drops, driven by EMEA and NA, and never 
 
 ### Loyalty Members
 
-Loyalty members in NA were weighted heavily towards 27in 4K Gaming Monitor and Apple Airpod Headphones, accounting for 80% of all sales among. While quite volatile, overall sales followed a standard bell curve as sales spiked during Covid-19. The Thinkpad Laptop had volatile sales, hitting peaks at the end of 2020, and again in August of 2021. Macbook Air Laptop sales didn't occur among loyalty members until 7/31/2021.
+NA loyalty sales were concentrated in two products and followed a rough bell curve, peaking in late 2021.
+
+- The 27in 4K Gaming Monitor and Apple Airpods Headphones made up 80% of NA loyalty sales.
+- The ThinkPad Laptop was volatile, peaking in December 2020 and again in August 2021.
+- Loyalty members didn't buy the Macbook Air Laptop until July 2021.
 
 ### Non-Loyalty Members
 
-NA Non-loyalty member sales were led by the Macbook Air Laptop in 2020, accounting for 40% of all sales of that year. By 2021, those sales had dropped by 52%, dropping again in 2022 by 66%. The 27in 4K Gaming Monitor was initially the top seller in 2019, accounting for 38% of sales. Sales of the 27in 4K Gaming Monitor were eclipsed by the Macbook Air Laptop, but in 2021 and 2022 sales of the Macbook Air Laptop had dropped so much that the 27in 4K Gaming Monitor again became the top-seller among non-loyalty members.
+NA non-loyalty sales shifted from the 27in 4K Gaming Monitor to the Macbook Air Laptop in 2020, then back as Macbook sales collapsed.
 
-Apple Airpods Headphones had volatile but stable growth in 2019 and 2020, hitting two peaks of >$64,000 in September 2020. By the start of 2021 sales began to tumble, hitting $22,000 by February 2021; which sales rarely exceeded for the remaining two years. ThinkPad Laptop sales never exceeded the other products, but had similar behavior: peak sales in 2020 followed by a dip in sales over the following two years. On average, ThinkPad Laptops accounted for only 13% of sales, but did exceed 20% in three separate months: 6/19, 8/21, and 4/22.
+- The 27in 4K Gaming Monitor was the top seller in 2019, with 38% of sales.
+- The Macbook Air Laptop took the lead in 2020 (40% of sales) and held it in 2021 despite a 52% drop.
+- After another 66% Macbook drop in 2022, the 27in 4K Gaming Monitor became the top seller again.
+- Apple Airpods Headphones peaked near $64,000 in August and September 2020, fell to $22,000 by February 2021, and stayed below $37,000 after that.
+- ThinkPad Laptop sales also peaked in 2020 and averaged about 11% of non-loyalty sales.
 
 # Refund Rates
 
